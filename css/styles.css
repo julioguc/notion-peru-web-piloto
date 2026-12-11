@@ -586,10 +586,8 @@ h1 {
 
 .plan-card {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  flex-direction: column;
+  gap: 6px;
   padding: 18px;
   border-radius: 18px;
   background: #1d1d1d;
@@ -598,14 +596,7 @@ h1 {
   color: #fff;
 }
 
-.plan-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  min-width: 0;
-}
-
-.plan-card .plan-copy > span {
+.plan-card span {
   color: #c9c5bd;
   font-weight: 700;
   font-size: 0.9rem;
@@ -624,23 +615,13 @@ h1 {
   color: #cfc4ff;
 }
 
-.plan-logo {
-  width: 72px;
-  height: 72px;
-  flex: 0 0 72px;
-  object-fit: contain;
-  object-position: center;
-  align-self: center;
-  margin-left: auto;
-}
-
 .plan-card-featured {
   background: #fff;
   color: var(--ink);
   border-color: #fff;
 }
 
-.plan-card-featured .plan-copy > span,
+.plan-card-featured span,
 .plan-card-featured em {
   color: var(--accent-dark);
 }
