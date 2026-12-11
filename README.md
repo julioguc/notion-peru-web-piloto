@@ -20,5 +20,6 @@ Luego visita `http://localhost:8000`.
 - `assets/notion-peru-portada.gif`: portada del sitio actual
 - `assets/coworking.png`: imagen del coworking
 - `assets/logo-notion-peru.gif`: logo de la comunidad
+- `assets/plan-mensual.png`, `assets/plan-trimestral.png`, `assets/plan-semestral.png`, `assets/plan-anual.png`: logos de cada plan de suscripción
 
 Las imágenes se guardaron en el repositorio porque los enlaces firmados de Notion caducan.
